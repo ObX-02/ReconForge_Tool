@@ -1,0 +1,9 @@
+{
+    "target": "example.com",
+    "subfinder_results": 40139,
+    "assetfinder_results": 22,
+    "unique_subdomains": 40144,
+    "in_scope": 1,
+    "out_of_scope": 40143,
+    "live_in_scope": 1
+}
