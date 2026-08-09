@@ -1,6 +1,6 @@
 # ReconForge
 
-**ReconForge v2.0.0 — Passive Reconnaissance Framework**
+**ReconForge v1.0.0 — Passive Reconnaissance Framework**
 
 ReconForge is a modular reconnaissance framework designed to automate the early stages of authorized security testing.
 
